@@ -10,3 +10,6 @@
 | Column | Type | Index | NotNull | Default | MaxLength |
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | text | string | * | * |  | 140 |
+
+## tags & taggings
+Depends on [acts-as-taggable-on](https://github.com/mbleigh/acts-as-taggable-on)
