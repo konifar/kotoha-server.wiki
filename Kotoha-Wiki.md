@@ -7,6 +7,7 @@
 # テーブル構成
 
 ## phrases
+
 | Column | Type | Index | NotNull | Default | MaxLength |
 |:--:|:--:|:--:|:--:|:--:|
 | text | string | * | * |  | 140 |
